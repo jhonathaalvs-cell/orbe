@@ -44,6 +44,12 @@
     font-weight: 500
 }
 
+.card-top svg {
+    width: 17px;
+    height: 16px;
+    fill: currentColor
+}
+
 .balance-card .card-top {
     color: #b4c8bc
 }

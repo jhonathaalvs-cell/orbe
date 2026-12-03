@@ -100,6 +100,14 @@ const subPages = {
     openError: "Não foi possível abrir suas metas",
     load: async () => (await import("../pages/goals/goals.js")).mountGoalsPage,
   },
+  movimentacoes: {
+    style: "transactions",
+    path: "src/pages/transactions/index.html",
+    title: "Movimentações",
+    loadError: "Não foi possível carregar as movimentações.",
+    openError: "Não foi possível abrir as movimentações",
+    load: async () => (await import("../pages/transactions/transactions.js")).mountTransactionsPage,
+  },
   cartoes: {
     style: "cards",
     path: "src/pages/cards/index.html",
@@ -172,12 +180,6 @@ appRoot.addEventListener("click", (event) => {
   document.querySelector("#mobileMore")?.setAttribute("aria-expanded", "false");
 
   if (page === "inicio" || subPages[page]) return navigateTo(page);
-  if (page === "movimentacoes") {
-    const selector = ".transactions-panel";
-    if (appRoot.querySelector(selector)) appRoot.querySelector(selector).scrollIntoView({ behavior: "smooth", block: "center" });
-    else showDashboard(currentUser).then(() => appRoot.querySelector(selector)?.scrollIntoView({ behavior: "smooth", block: "center" }));
-    return;
-  }
   const toast = appRoot.querySelector("#toast");
   if (toast) {
     toast.textContent = `${link.textContent.trim()} faz parte das próximas etapas do projeto.`;

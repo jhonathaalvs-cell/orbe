@@ -1,0 +1,124 @@
+<section class="movements-page" id="movementsRoot">
+  <div class="page-heading">
+    <div>
+      <div class="eyebrow"><span class="live-dot"></span> RELATÓRIO</div>
+      <h1>Movimentações</h1>
+      <p>Veja tudo o que entrou e saiu e filtre os gastos por categoria.</p>
+    </div>
+  </div>
+
+  <div class="movements-filter-toggle">
+  <button
+    class="button button-quiet"
+    id="movToggleFilters"
+    type="button"
+    aria-expanded="false"
+    aria-controls="movFilters"
+  >
+  Filtrar
+  </button>
+</div>
+
+<section
+  class="panel movements-filters"
+  id="movFilters"
+  aria-label="Filtros"
+  hidden
+>
+  <label>
+    Período
+    <select id="movPeriod"></select>
+  </label>
+
+  <label>
+    Tipo
+    <select id="movType">
+      <option value="all">Receitas e despesas</option>
+      <option value="expense">Só despesas</option>
+      <option value="income">Só receitas</option>
+    </select>
+  </label>
+
+  <label>
+    Categoria
+    <select id="movCategory">
+      <option value="">Todas as categorias</option>
+    </select>
+  </label>
+
+  <button class="button button-quiet" id="movClear" type="button">
+    Limpar filtros
+  </button>
+
+  <button class="button" id="movApply" type="button">
+    Aplicar filtros
+  </button>
+</section>
+
+  <section class="summary-grid movements-summary" aria-live="polite">
+    <article class="summary-card balance-card">
+      <div class="card-top"><span id="movResultLabel">Resultado do período</span><span class="card-symbol">◉</span>
+      </div>
+      <div class="amount" id="movResult">R$ 0,00</div>
+      <div class="card-foot"><span>receitas menos despesas</span></div>
+    </article>
+    <article class="summary-card income-summary">
+      <div class="card-top"><span>Receitas</span><span class="soft-icon mint">↙</span></div>
+      <div class="amount" id="movIncome">R$ 0,00</div>
+      <div class="card-foot"><span id="movIncomeCount">0 lançamentos</span></div>
+    </article>
+    <article class="summary-card expense-summary">
+      <div class="card-top"><span>Gastos</span><span class="soft-icon peach">↗</span></div>
+      <div class="amount" id="movExpense">R$ 0,00</div>
+      <div class="card-foot"><span id="movExpenseCount">0 lançamentos</span></div>
+    </article>
+    <article class="summary-card">
+      <div class="card-top"><span>Maior categoria de gasto</span></div>
+      <div class="amount movements-top-name" id="movTopName">—</div>
+      <div class="card-foot"><span id="movTopFoot">sem gastos no filtro</span></div>
+    </article>
+  </section>
+
+  <div class="movements-layout">
+    <article class="panel movements-table-panel">
+      <div class="panel-heading">
+        <div>
+          <h2>Todas as movimentações</h2>
+          <p id="movCount">Carregando...</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>DESCRIÇÃO</th>
+              <th>CATEGORIA</th>
+              <th>DATA</th>
+              <th>VALOR</th>
+            </tr>
+          </thead>
+          <tbody id="movRows">
+            <tr>
+              <td colspan="4" class="empty-transactions">Carregando movimentações...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="movements-note" id="movNote" hidden></p>
+      <div class="movements-more"><button class="button button-quiet" id="movMore" type="button" hidden>Mostrar
+          mais</button></div>
+    </article>
+
+    <article class="panel movements-categories">
+      <div class="panel-heading">
+        <div>
+          <h2>Gastos por categoria</h2>
+          <p>Toque em uma categoria para filtrar</p>
+        </div>
+      </div>
+      <div class="category-list" id="movCategoryList">
+        <p class="empty-transactions">Carregando...</p>
+      </div>
+    </article>
+  </div>
+</section>

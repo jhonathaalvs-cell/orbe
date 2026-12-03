@@ -8,6 +8,7 @@ const pageStyles = {
   commitments: ["core/layout.css", "components/components.css", "pages/dashboard.css", "core/responsive.css", "components/sidebar-nav.css", "components/mobile-nav.css", "components/dialogs.css", "pages/commitments.css"],
   goals: ["core/layout.css", "components/components.css", "pages/dashboard.css", "core/responsive.css", "components/sidebar-nav.css", "components/mobile-nav.css", "components/dialogs.css", "pages/goals.css"],
   cards: ["core/layout.css", "components/components.css", "pages/dashboard.css", "core/responsive.css", "components/sidebar-nav.css", "components/mobile-nav.css", "components/dialogs.css", "pages/cards.css"],
+  transactions: ["core/layout.css", "components/components.css", "pages/dashboard.css", "core/responsive.css", "components/sidebar-nav.css", "components/mobile-nav.css", "components/dialogs.css", "pages/transactions.css"],
 };
 
 const pageStyleLoads = new WeakMap();

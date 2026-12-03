@@ -28,10 +28,16 @@
     border: 0;
     border-radius: 9px;
     background: transparent;
-    color: #050505;
+    color: #050505c7;
     text-decoration: none;
     cursor: pointer;
     -webkit-tap-highlight-color: transparent;
+  }
+
+.mobile-nav-item svg {
+    width: 20px;
+    height: 24px;
+    fill: currentColor;
   }
 
   .mobile-nav-item > span {

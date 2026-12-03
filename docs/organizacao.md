@@ -27,6 +27,10 @@
 | `firebase-config.local.js`, `firebase-config.local.example.js`, `config.js` | removidos / renomeado para `firebase-config.example.js` |
 | mais de 25 pastas vazias com `.gitkeep` | removidas |
 
+## Tela de Movimentações
+
+`src/pages/transactions/` tem `index.html`, `transactions.js` (tela) e `report.js` (cálculos puros: junção de movimentações e compras de cartão, filtros, totais, gastos por categoria). As categorias vêm das próprias movimentações da pessoa; não há coleção de categorias. A regra de "o que conta como receita/despesa" fica em `src/utils/movements.js` e é usada também pelo dashboard.
+
 ## Fora do escopo desta organização (decisões pendentes)
 
 - Os CSS não tiveram o conteúdo alterado. `pages/dashboard.css` também estiliza contas, compromissos, metas e cartões; separar o que é compartilhado muda a cascata e exige conferência visual.
